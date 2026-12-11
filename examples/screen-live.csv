@@ -1,0 +1,4 @@
+rank,query,name,symbol,id,status,risk_score_100,verdict,market_cap_usd,volume_to_mcap,flag_count,top_flag_or_error,attribution
+1,BONK,Bonk,BONK,bonk,scored,83,LOWER RISK (still verify manually),163477643.0,0.08651893763846351,2,-10: Price -96.8% below all-time high,Data by CoinGecko API (https://www.coingecko.com/en/api)
+2,WIF,dogwifhat,WIF,dogwifcoin,scored,83,LOWER RISK (still verify manually),115457895.0,0.2643226606547781,2,-10: Price -97.6% below all-time high,Data by CoinGecko API (https://www.coingecko.com/en/api)
+3,JUP,Jupiter,JUP,jupiter-exchange-solana,scored,82,LOWER RISK (still verify manually),630964080.0,0.05694089749134372,2,-10: Price -90.5% below all-time high,Data by CoinGecko API (https://www.coingecko.com/en/api)
