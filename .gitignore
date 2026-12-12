@@ -1,0 +1,11 @@
+# Secrets: never commit a real API key (M3). agent.py reads the
+# COINGECKO_API_KEY environment variable only; it does not read .env.
+.env
+.env.*
+!.env.example
+*.key
+# Python bytecode
+__pycache__/
+*.py[cod]
+# Internal submit checklist (contains payout shorthand; not for public repo)
+SUBMIT.md
